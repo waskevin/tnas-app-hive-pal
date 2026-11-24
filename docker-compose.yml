@@ -1,0 +1,6 @@
+services:
+  hive-pal:
+    image: apache/hive:standalone-metastore-nightly
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
