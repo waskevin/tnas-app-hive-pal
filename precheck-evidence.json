@@ -1,0 +1,14 @@
+{
+  "number": 53,
+  "name": "Hive-Pal",
+  "dual_arch": true,
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "evidence": "runtime_logs_tcp",
+  "screenshot_path": "precheck-screenshots/hive-pal/x86_64/runtime-evidence.png",
+  "precheck_status": "runtime_ok",
+  "runtime_note": "NAS x86_64 Hive standalone metastore initialized its schema successfully, started the Metastore Server on 9083, and a host TCP socket connection to the mapped port succeeded. No web endpoint is provided; runtime log/port evidence captured.",
+  "submission_status": "not_submitted"
+}
